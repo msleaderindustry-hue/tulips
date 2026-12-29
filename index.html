@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Живой букет тюльпанов </title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="canvas-container"></div>
+
+  <div class="love-banner" id="love-banner" aria-live="polite">
+    <div class="love-phrase" id="love-phrase">Я тебя люблю</div>
+  </div>
+
+  <div class="subtitle-stage idle" id="subtitle-stage" aria-live="polite">
+    <div class="subtitle-line instrumental" id="subtitle-line">♪</div>
+    <div class="subtitle-trans" id="subtitle-trans"></div>
+    <div class="subtitle-glow-bar"></div>
+  </div>
+
+  <audio id="bg-music" preload="auto" loop playsinline src="https://s3.ustatik.com/audio.com.audio/transcoding/28/25/1877502748082528-1877502748128682-1877502758227056.mp3?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=F0E8U41NBMMW3Y027UTJ%2F20261229%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20261229T065533Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=1bafab8b0abcbabde76cb2aa9e8e2e06d998858aaf241d1b7287391959df98d9"></audio>
+  <button class="music-pill" id="music-pill" type="button" aria-label="Музыка">
+    <span class="music-dot"></span>
+    <span id="music-label">Включить музыку</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
